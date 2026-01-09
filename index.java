@@ -1,4 +1,4 @@
-//Defining global variables
+//Defining global variables 
 float PIvalue;
 int scene = 1;
 int level = 0;
