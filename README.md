@@ -60,7 +60,7 @@ Intersection functions: there are various functions to check intersections betwe
 ## Lessons
 This project taught me how to repurpose an old project into something that was similar in some ways, but also completely different. 
 I used my code for Super Smash Ball as a base, and repurposed it to be a 2 player team platformer game with levels rather than a ball smash battle game.
-The main things I reused were the classes for buttons, sprites, and platforms, but there were many new things I had to add, like obstacles, portals, etc.
+The main things I reused were the classes for buttons, sprites, and platforms, but there were many new things I had to add, like obstacles, portals, scene pathing, win conditions, etc.
 
 
 ## Acknowledgements
