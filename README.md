@@ -1,7 +1,7 @@
 <!-- TITLE AND SHORT DESCRIPTION -->
 <div align="center">
-  <h1 align="center">Super-Smash-Ball</h1>
-  <p>A 2D ball smash game based on Super Smash Bros.</p>
+  <h1 align="center">An-Explosive-Connection</h1>
+  <p>A 2-player platformer based on Fireboy and Watergirl</p>
   <img src="README_logo.png" alt="Logo" width="1300" height="600">
   <a href="https://super-smash-ball-v-11--ArmaghanAlvi1.replit.app">
     <p >Link to Game</p>
